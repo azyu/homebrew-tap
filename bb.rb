@@ -1,24 +1,24 @@
 class Bb < Formula
   desc "Bitbucket Cloud CLI inspired by gh"
   homepage "https://github.com/azyu/bb-cli"
-  version "0.2.9"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/azyu/bb-cli/releases/download/v0.2.9/bb_0.2.9_macos_arm64.tar.gz"
-      sha256 "51181c513a46bd61b4d58ac9a2e8c8237f9fc9ef58c5317465dbb9bb413a6556"
+      url "https://github.com/azyu/bb-cli/releases/download/v0.3.0/bb_0.3.0_macos_arm64.tar.gz"
+      sha256 "0077d2831d7117a612bf08f5749fb644931fd5193ea70e4d355879e9a1eed333"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/azyu/bb-cli/releases/download/v0.2.9/bb_0.2.9_linux_amd64.tar.gz"
-      sha256 "a045755ea131659391f065509d815bbe24ded6a6773b20ee92147d29876175c5"
+      url "https://github.com/azyu/bb-cli/releases/download/v0.3.0/bb_0.3.0_linux_amd64.tar.gz"
+      sha256 "22e4bb38c31a0b4a9d15a2ce20d0f4bfebdc3181fefb5259af25a1875d296396"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/azyu/bb-cli/releases/download/v0.2.9/bb_0.2.9_linux_arm64.tar.gz"
-      sha256 "c8aebde287dbe5271d09706983e8d7ade0931b057963ea3613637a7bec7e5b8a"
+      url "https://github.com/azyu/bb-cli/releases/download/v0.3.0/bb_0.3.0_linux_arm64.tar.gz"
+      sha256 "2fcb4a13e961fa551cd6b3ba22e93f63cbc737460eb55d22fddaedb0a9d9c801"
     end
   end
 
