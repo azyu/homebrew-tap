@@ -1,6 +1,6 @@
 cask "transnovel" do
-  version "0.1.6"
-  sha256 "9292a6004e57250851d97b656787cf38ce6815c93d408f5e008e61e0ca4b381e"
+  version "0.1.7"
+  sha256 "b8c59670ae99542c09bc43bd47e013c0f4f246ca802fc9d831be7320cadc0363"
 
   url "https://github.com/azyu/transnovel/releases/download/v#{version}/TransNovel_#{version}_aarch64.dmg"
   name "TransNovel"
